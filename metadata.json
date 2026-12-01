@@ -1,0 +1,6 @@
+{
+  "name": "Silong Coffee",
+  "description": "Specialty coffee house, bakery, and neighborhood third place in Teacher's Village, Quezon City.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
